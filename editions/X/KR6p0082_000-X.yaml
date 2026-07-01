@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6p0082/x/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 三時繫念儀範
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X74/X74n1465.xml
+    old_id: X74n1465
+hash: sha256:d3ff0ffcf563ea348398143ba3158272cbbd4ee32485c614fd63677944072b21

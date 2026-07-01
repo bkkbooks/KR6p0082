@@ -1,0 +1,712 @@
+canonical_identifier: bkk:krp/KR6p0082/v1
+canonical_location: https://kanripo.org/bkk/KR6p0082/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 三時繫念儀範
+  identifiers:
+    alt_id:
+    - X74n1465
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X74/X74n1465.xml
+    old_id: X74n1465
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6p0082_000.yaml, hash: 'sha256:d3ff0ffcf563ea348398143ba3158272cbbd4ee32485c614fd63677944072b21'}
+  - {seq: 1, filename: KR6p0082_001.yaml, hash: 'sha256:2edf75f25f53af08df5edbad1fa8dde8a0122be33b42f794919cf10cf7bc7985'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6p0082_001.markers.yaml, hash: 'sha256:afcd3a24be9187b2e878f065f0491938ff20f5b8330add3843e0210e47f19628'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 12157
+  label: 中峯三時繫念儀範
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 前行
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-2
+    span:
+    - body
+    - 0
+    - 0
+  label: 舉呪
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-3
+    span:
+    - body
+    - 113
+    - 113
+  label: 雲集讚
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-4
+    span:
+    - body
+    - 162
+    - 162
+  label: 登座偈
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-5
+    span:
+    - body
+    - 193
+    - 193
+  label: 提綱
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-6
+    span:
+    - body
+    - 275
+    - 275
+  label: 緣起
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-7
+    span:
+    - body
+    - 499
+    - 499
+  label: 祝香舉香光王如來然香供養和
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-8
+    span:
+    - body
+    - 756
+    - 756
+  label: 祝水
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-9
+    span:
+    - body
+    - 953
+    - 953
+  label: 讚極樂世界
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-10
+    span:
+    - body
+    - 1001
+    - 1001
+  label: 讚阿彌陀佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-11
+    span:
+    - body
+    - 1034
+    - 1034
+  label: 讚觀音菩薩
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-12
+    span:
+    - body
+    - 1067
+    - 1067
+  label: 讚勢至菩薩
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-13
+    span:
+    - body
+    - 1100
+    - 1100
+  label: 讚海眾菩薩
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-14
+    span:
+    - body
+    - 1133
+    - 1133
+  label: 讚西方眾聖
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-15
+    span:
+    - body
+    - 1166
+    - 1166
+  label: 讚聖賢安座
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-16
+    span:
+    - body
+    - 1207
+    - 1207
+  label: 呈意
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-17
+    span:
+    - body
+    - 1572
+    - 1572
+  label: 演念
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-18
+    span:
+    - body
+    - 1861
+    - 1861
+  label: 第一時佛事
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-19
+    span:
+    - body
+    - 1885
+    - 1885
+  label: 提綱
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-20
+    span:
+    - body
+    - 2208
+    - 2208
+  label: 講演
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-21
+    span:
+    - body
+    - 2749
+    - 2749
+  label: 舉念
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-22
+    span:
+    - body
+    - 2798
+    - 2798
+  label: 懺悔
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-23
+    span:
+    - body
+    - 3229
+    - 3229
+  label: 發願
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-24
+    span:
+    - body
+    - 3336
+    - 3336
+  label: 西方讚和念
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-25
+    span:
+    - body
+    - 3395
+    - 3395
+  label: 齋佛儀式
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-26
+    span:
+    - body
+    - 3399
+    - 3399
+  label: 起三十五佛懺悔經
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-27
+    span:
+    - body
+    - 3458
+    - 3458
+  label: 徧食
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-28
+    span:
+    - body
+    - 3556
+    - 3556
+  label: 變食真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-29
+    span:
+    - body
+    - 3582
+    - 3582
+  label: 甘露真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-30
+    span:
+    - body
+    - 3673
+    - 3673
+  label: 普供養真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-31
+    span:
+    - body
+    - 3691
+    - 3691
+  label: 供香花讚
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-32
+    span:
+    - body
+    - 3738
+    - 3738
+  label: 供四聖讚
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-33
+    span:
+    - body
+    - 3770
+    - 3770
+  label: 供法寶讚
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-34
+    span:
+    - body
+    - 3802
+    - 3802
+  label: 供三界讚
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-35
+    span:
+    - body
+    - 3834
+    - 3834
+  label: 供六道讚
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-36
+    span:
+    - body
+    - 3866
+    - 3866
+  label: 其二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-37
+    span:
+    - body
+    - 3951
+    - 3951
+  label: 疏式
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-38
+    span:
+    - body
+    - 4407
+    - 4407
+  label: 第二時佛事
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-39
+    span:
+    - body
+    - 4431
+    - 4431
+  label: 提綱
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-40
+    span:
+    - body
+    - 4620
+    - 4620
+  label: 講演
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-41
+    span:
+    - body
+    - 5375
+    - 5375
+  label: 懺悔
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-42
+    span:
+    - body
+    - 5826
+    - 5826
+  label: 發願
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-43
+    span:
+    - body
+    - 5920
+    - 5920
+  label: 彌陀讚
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-44
+    span:
+    - body
+    - 5983
+    - 5983
+  label: 彌陀讖儀
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-45
+    span:
+    - body
+    - 6000
+    - 6000
+  label: 提綱
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-46
+    span:
+    - body
+    - 6158
+    - 6158
+  label: 緣起
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-47
+    span:
+    - body
+    - 6350
+    - 6350
+  label: 讚佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-48
+    span:
+    - body
+    - 6440
+    - 6440
+  label: 禮佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-49
+    span:
+    - body
+    - 6769
+    - 6769
+  label: 發願
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-50
+    span:
+    - body
+    - 7369
+    - 7369
+  label: 祝願
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-51
+    span:
+    - body
+    - 7415
+    - 7415
+  label: 其二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-52
+    span:
+    - body
+    - 7445
+    - 7445
+  label: 其三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-53
+    span:
+    - body
+    - 7475
+    - 7475
+  label: 其四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-54
+    span:
+    - body
+    - 7505
+    - 7505
+  label: 其五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-55
+    span:
+    - body
+    - 7535
+    - 7535
+  label: 其六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-56
+    span:
+    - body
+    - 7565
+    - 7565
+  label: 其七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-57
+    span:
+    - body
+    - 7594
+    - 7594
+  label: 懺悔
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-58
+    span:
+    - body
+    - 8121
+    - 8121
+  label: 西方讚
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-59
+    span:
+    - body
+    - 8269
+    - 8269
+  label: 第三時佛事
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-60
+    span:
+    - body
+    - 8292
+    - 8292
+  label: 提綱
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-61
+    span:
+    - body
+    - 8523
+    - 8523
+  label: 講演
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-62
+    span:
+    - body
+    - 9276
+    - 9276
+  label: 讖悔
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-63
+    span:
+    - body
+    - 9710
+    - 9710
+  label: 發願
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-64
+    span:
+    - body
+    - 9776
+    - 9776
+  label: 西方讚
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-65
+    span:
+    - body
+    - 9857
+    - 9857
+  label: 勸人念佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-66
+    span:
+    - body
+    - 11103
+    - 11103
+  label: 念佛正因說
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0082_X_001-mulu-67
+    span:
+    - body
+    - 11705
+    - 11705
+  label: No. 1465-A 重刻三時繫念䟦
+  type: mulu
+  level: 1
+hash: sha256:6f6c03eedd3b12c93d09f00459e925f9ba6b7686cad4dbbf4d1729f9d4e84b19
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
