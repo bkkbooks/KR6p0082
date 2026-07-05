@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6p0082_000.yaml, hash: 'sha256:d3ff0ffcf563ea348398143ba3158272cbbd4ee32485c614fd63677944072b21'}
-  - {seq: 1, filename: KR6p0082_001.yaml, hash: 'sha256:2edf75f25f53af08df5edbad1fa8dde8a0122be33b42f794919cf10cf7bc7985'}
+  - {seq: 1, filename: KR6p0082_001.yaml, hash: 'sha256:9311fc063f00eb13557dd69e39aa1568beea8750eb98e718f2a56843202a1b43'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6p0082_001.markers.yaml, hash: 'sha256:afcd3a24be9187b2e878f065f0491938ff20f5b8330add3843e0210e47f19628'}
+  - {seq: 0, role: markers, filename: assets/KR6p0082_000.markers.yaml, hash: 'sha256:759436c9b3892d6e7a368f6a6d409799859d66b319ad18754a6111be270df65f'}
+  - {seq: 1, role: markers, filename: assets/KR6p0082_001.markers.yaml, hash: 'sha256:436ac6b9f030d27d3e576424a3e50b2d879e1f912b7186932be25c65dd25850f'}
 table_of_contents:
 - ref:
     seq: 1
@@ -706,7 +707,4 @@ table_of_contents:
   label: No. 1465-A 重刻三時繫念䟦
   type: mulu
   level: 1
-hash: sha256:6f6c03eedd3b12c93d09f00459e925f9ba6b7686cad4dbbf4d1729f9d4e84b19
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:09300f7e05e4d5b419235b9ccf1a03a0cf0b79dbe39fa46c4de5fc0a64b3298f
